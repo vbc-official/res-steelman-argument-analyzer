@@ -1,0 +1,17 @@
+{
+  "name": "res-steelman-argument-analyzer",
+  "displayName": "Steelmanning Opposing Arguments to Stress-Test Strategy (Phản biện Steelman dựng phiên bản mạnh nhất của quan điểm đối lập)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-steelman-argument-analyzer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Steelmanning Opposing Arguments to Stress-Test Strategy | Phản biện Steelman dựng phiên bản mạnh nhất của quan điểm đối lập - Tái cấu trúc phiên bản thuyết phục và thiện chí nhất",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-steelman-argument-analyzer (Phản biện Steelman dựng phiên bản mạnh nhất của quan điểm đối lập) to my current task",
+    "Validate inputs and checklist for res-steelman-argument-analyzer"
+  ]
+}
